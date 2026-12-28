@@ -2,3 +2,4 @@ Resolved line from master and feature-A
 Temporary revert test line
 Reset step 1
 Reset step 2
+Reset step 3
