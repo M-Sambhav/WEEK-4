@@ -1,1 +1,1 @@
-Master conflict line
+Resolved line from master and feature-A
