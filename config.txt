@@ -1,1 +1,1 @@
-Main branch config line
+Feature branch config line
